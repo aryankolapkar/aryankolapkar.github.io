@@ -1979,12 +1979,7 @@
 
       .work-feature figure { justify-self: center; }
       .work-entry figure { margin-top: 10px; }
-      .work-clips {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        align-items: start;
-        gap: 12px;
-      }
+      .work-clips figure + figure { margin-top: 16px; }
       .work-feature video,
       .work-entry video,
       .work-chart img {
@@ -2005,6 +2000,7 @@
 
       .work-clips video {
         width: 100%;
+        max-height: none;
         aspect-ratio: 4 / 3;
       }
 
@@ -2119,8 +2115,8 @@
             </article>
 
             <article class="work-entry">
-              <h4>Pick and place, with feedback</h4>
-              <p>I fine-tuned π0.5 on teleoperated demonstrations, then collected human corrections during rollouts for DAgger.</p>
+              <h4>Training π0.5 with corrective actions</h4>
+              <p>I adapted π0.5 to a new embodiment using a custom single-arm AgileX NERO setup. I fine-tuned it on teleoperated demonstrations, then used DAgger to learn from corrective actions collected during rollouts.</p>
               <a class="project-link" href="https://huggingface.co/datasets/aryan-kolapkar/PickPlace_AgileXNero_singlearm"><img class="work-link-icon" src="media/selected-work/hugging-face.png" alt="" width="15" height="14"> dataset card ↗</a>
               <div class="work-clips">
                 <figure>
